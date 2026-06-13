@@ -1,0 +1,16 @@
+[project]
+name = "ocr-pipeline"
+version = "0.1.0"
+description = "OCR Pipeline: PDF → OCR → NER → Summarization → TTS"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
